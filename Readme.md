@@ -1,6 +1,6 @@
 
 <div align="center">
-   <h1>🏡 HomiStay</h1>
+   <h1>🏡 HomeStay</h1>
    <p>
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
@@ -11,9 +11,9 @@
    <p><b>Full-stack homestay listing and review platform</b></p>
 </div>
 
-# HomiStay [Live Demo](https://homistay-leme.onrender.com)
+# HomeStay
 
-HomiStay is a full-stack web application designed to facilitate the <b>listing, discovery, and review</b> of homestay accommodations. Inspired by platforms like Airbnb, it allows users to browse, create, and manage property listings, as well as leave reviews for their stays.
+HomeStay is a full-stack web application designed to facilitate the <b>listing, discovery, and review</b> of homestay accommodations. Inspired by platforms like Airbnb, it allows users to browse, create, and manage property listings, as well as leave reviews for their stays.
 
 
 ## Features
@@ -51,8 +51,8 @@ views/                # EJS templates for UI rendering
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/gulshankumar143/HomiStay
-   cd HomiStay
+   git clone https://github.com/manishray07/HomeStay
+   cd HomeStay
    ```
 2. **Install dependencies:**
    ```bash
@@ -108,14 +108,3 @@ The application follows RESTful conventions. Key endpoints include:
 - 🏠 **Listing Owner:** Can edit or delete their own listings.
 - ⭐ **Review Author:** Can delete their own reviews.
 
-## Deployment & Environment
-
-## 🚢 Deployment & Environment
-
-To deploy this app:
-1. Set up a MongoDB database (e.g., MongoDB Atlas).
-2. Configure environment variables in `.env`:
-   - `DB_URL` — MongoDB connection string
-   - `SECRET` — Session secret
-   - `CLOUDINARY_*` — (if using image uploads)
-3. Deploy to a Node.js hosting provider (e.g., Render, Vercel, Heroku).
